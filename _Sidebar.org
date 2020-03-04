@@ -1,0 +1,16 @@
+1. Introduction
+2. Configuration
+  3. Configuring repository structure
+  4. Configuring content containers
+  5. Configuring activity metadata
+  6. Configuring relationships
+7. Publishing
+  8. Published repository catalog
+  9. content_repository_ID -> index.json
+  10. ID.container.json
+  11. assessments.json
+  12. ID.exam.json
+  13. Published repository structure
+14. Extensions
+  15. Content Elements
+  16. Content Containers
