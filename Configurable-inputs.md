@@ -148,7 +148,7 @@ meta: [{
 
 ## Preview
 
-![Select](./images/1.3.-Configuring-activity-metadata/SelectGif.gif)
+![Select](./images/1.3.-Configuring-activity-metadata/select.gif)
 
 # 7. Date Picker
 
@@ -167,7 +167,7 @@ meta: [{
 
 ## Preview
 
-![Date picker](./images/1.3.-Configuring-activity-metadata/dateTime.png)
+![Date picker](./images/1.3.-Configuring-activity-metadata/datepicker.png)
 
 # 8. HTML with Quill editor
 
