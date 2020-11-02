@@ -8,7 +8,7 @@ Configurable inputs can be added to activity meta, teaching element meta and rep
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "inputKey",
     "type": "INPUT",
@@ -31,7 +31,7 @@ meta: [{
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "textareaKey",
     "type": "TEXTAREA",
@@ -55,7 +55,7 @@ meta: [{
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "checkboxKey",
     "type": "CHECKBOX",
@@ -72,7 +72,7 @@ meta: [{
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "switchKey",
     "type": "SWITCH",
@@ -89,7 +89,7 @@ meta: [{
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "colorKey",
     "type": "COLOR",
@@ -107,7 +107,7 @@ To enable multiselect change the multiple prop to true.
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "selectKey",
     "type": "SELECT",
@@ -156,7 +156,7 @@ Note: to disable time picker, change hideTime prop to false
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "datePicker",
     "type": "DATETIME",
@@ -173,7 +173,7 @@ meta: [{
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "html",
     "type": "HTML",
@@ -189,7 +189,7 @@ meta: [{
 
 ## Code example
 
-```
+```JSON
 meta: [{
     "key": "file",
     "type": "FILE",
