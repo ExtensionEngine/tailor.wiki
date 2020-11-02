@@ -164,7 +164,7 @@ meta: [{
 
 ## Preview
 
-![Date picker](./images/1.3.-Configuring-activity-metadata/datepicker.png)
+![Date picker](./images/1.3.-Configuring-activity-metadata/dateTime.png)
 
 # 8. HTML with Quill editor
 
