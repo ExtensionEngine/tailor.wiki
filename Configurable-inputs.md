@@ -152,13 +152,16 @@ meta: [{
 
 # 7. Date Picker
 
+Note: to disable time picker, change hideTime prop to false
+
 ## Code example
 
 ```
 meta: [{
     "key": "datePicker",
     "type": "DATETIME",
-    "label": "date picker"
+    "label": "date picker",
+    "hideTime": false
 }]
 ```
 
