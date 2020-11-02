@@ -1,6 +1,6 @@
 # Introduction
 
-Configurable inputs can be added to activity meta, teaching element meta and repository meta.
+Configurable inputs are meta elements that can be added to activity, teaching element and repository.
 
 ![Sidebar](./images/1.3.-Configuring-activity-metadata/activity-sidebar.png)
 
