@@ -2,8 +2,6 @@
 
 Configurable inputs are meta elements that can be added to activity, teaching element and repository. Core meta elements are listed below, but custom meta element may be added as an extension.
 
-![Sidebar](./images/1.3.-Configuring-activity-metadata/activity-sidebar.png)
-
 # 1. Input
 
 ## Code example
