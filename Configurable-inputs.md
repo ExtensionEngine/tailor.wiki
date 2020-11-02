@@ -148,7 +148,7 @@ meta: [{
 
 ## Preview
 
-![Select](./images/1.3.-Configuring-activity-metadata/NewSelect.png)
+![Select](./images/1.3.-Configuring-activity-metadata/SelectGif.gif)
 
 # 7. Date Picker
 
