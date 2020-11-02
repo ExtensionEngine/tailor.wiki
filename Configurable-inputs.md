@@ -103,6 +103,8 @@ meta: [{
 
 # 6. Select
 
+To enable multiselect change the multiple prop to true.
+
 ## Code example
 
 ```
@@ -146,12 +148,9 @@ meta: [{
 
 ## Preview
 
-![Select](./images/1.3.-Configuring-activity-metadata/select.png)
+![Select](./images/1.3.-Configuring-activity-metadata/NewSelect.png)
 
-## Multiselect
-For multiselect change multiple prop to true
-
-# 8. Date Picker
+# 7. Date Picker
 
 ## Code example
 
@@ -167,7 +166,7 @@ meta: [{
 
 ![Date picker](./images/1.3.-Configuring-activity-metadata/datepicker.png)
 
-# 9. HTML with Quill editor
+# 8. HTML with Quill editor
 
 ## Code example
 
@@ -183,7 +182,7 @@ meta: [{
 
 ![HTML Quill](./images/1.3.-Configuring-activity-metadata/html-quill.png)
 
-# 10. File upload
+# 9. File upload
 
 ## Code example
 
