@@ -1,6 +1,6 @@
 # Introduction
 
-Configurable inputs are meta elements that can be added to activity, teaching element and repository. Core meta elements are listed below, but custom meta element may be added as an extension.
+Configurable inputs are elements that can be added to a repository, activity or content element. Core input elements are listed below, but custom inputs may be added as an extension.
 
 # 1. Input
 
