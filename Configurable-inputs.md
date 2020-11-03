@@ -13,7 +13,7 @@ const example = {
   type: 'INPUT',
   key: 'foo',
   label: 'Foo'
-}
+};
 ```
 
 ### Validation
