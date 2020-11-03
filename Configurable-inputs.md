@@ -20,15 +20,15 @@ const exampleInput = {
 ....
 
 Pre-installed core inputs:
-1. [Standard input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#1-input)
+1. [Standard input](#1-input)
 2. [Text Area](#2-text-area)
-3. [Select](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#3-select)
-4. [Checkbox](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#4-checkbox)
-5. [Switch](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#5-switch)
-6. [Date picker](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#6-date-picker)
-7. [File upload](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#7-file-upload)
-8. [HTML input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#8-html-with-quill-editor)
-9. [Color picker](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#9-color-picker)
+3. [Select](#3-select)
+4. [Checkbox](#4-checkbox)
+5. [Switch](#5-switch)
+6. [Date picker](#6-date-picker)
+7. [File upload](#7-file-upload)
+8. [HTML input](#8-html-with-quill-editor)
+9. [Color picker](#9-color-picker)
 
 # 1. Input
 
