@@ -2,7 +2,7 @@
 
 Configurable inputs are elements that can be associated with the repository, activity, or content element entity in order to store additional data about the entity. They are extensible and can be installed as a plugin.
 
-## Common configuration properties
+### Common configuration properties
 
 * key - property name that will be used to store input data
 
@@ -16,7 +16,7 @@ Configurable inputs are elements that can be associated with the repository, act
 }
 ```
 
-## Validation
+### Validation
 ....
 
 Pre-installed core inputs:
