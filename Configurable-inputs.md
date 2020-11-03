@@ -22,13 +22,13 @@ const example = {
 Pre-installed core inputs:
 1. [Standard input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#1-input)
 2. [Text Area](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#2-text-area)
-3. [Select](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#6-select)
-4. [Checkbox](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#3-checkbox)
-5. [Switch](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#4-switch)
-6. [Date picker](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#7-date-picker)
-7. [File upload](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#9-file-upload)
+3. [Select](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#3-select)
+4. [Checkbox](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#4-checkbox)
+5. [Switch](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#5-switch)
+6. [Date picker](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#6-date-picker)
+7. [File upload](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#7-file-upload)
 8. [HTML input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#8-html-with-quill-editor)
-9. [Color picker](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#5-color-picker)
+9. [Color picker](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#9-color-picker)
 
 ### 1. Input
 
@@ -77,57 +77,7 @@ meta: [{
 
 ![Text area](./images/1.3.-Configuring-activity-metadata/textarea.png)
 
-# 3. Checkbox
-
-## Code example
-
-```JSON
-meta: [{
-    "key": "checkboxKey",
-    "type": "CHECKBOX",
-    "label": "Generic checkbox label",
-    "description": "Description for a checkbox"
-}]
-```
-
-## Preview
-
-![Checkbox](./images/1.3.-Configuring-activity-metadata/checkbox.png)
-
-# 4. Switch
-
-## Code example
-
-```JSON
-meta: [{
-    "key": "switchKey",
-    "type": "SWITCH",
-    "label": "Generic switch label",
-    "description": "Description for a switch"
-}]
-```
-
-## Preview
-
-![Switch](./images/1.3.-Configuring-activity-metadata/switch.png)
-
-# 5. Color picker
-
-## Code example
-
-```JSON
-meta: [{
-    "key": "colorKey",
-    "type": "COLOR",
-    "label": "Pick a color"
-}]
-```
-
-## Preview
-
-![Color picker](./images/1.3.-Configuring-activity-metadata/color-picker.png)
-
-# 6. Select
+# 3. Select
 
 To enable multiselect change the multiple prop to true.
 
@@ -176,7 +126,41 @@ meta: [{
 
 ![Select](./images/1.3.-Configuring-activity-metadata/select.gif)
 
-# 7. Date Picker
+# 4. Checkbox
+
+## Code example
+
+```JSON
+meta: [{
+    "key": "checkboxKey",
+    "type": "CHECKBOX",
+    "label": "Generic checkbox label",
+    "description": "Description for a checkbox"
+}]
+```
+
+## Preview
+
+![Checkbox](./images/1.3.-Configuring-activity-metadata/checkbox.png)
+
+# 5. Switch
+
+## Code example
+
+```JSON
+meta: [{
+    "key": "switchKey",
+    "type": "SWITCH",
+    "label": "Generic switch label",
+    "description": "Description for a switch"
+}]
+```
+
+## Preview
+
+![Switch](./images/1.3.-Configuring-activity-metadata/switch.png)
+
+# 6. Date Picker
 
 Note: to disable time picker, change hideTime prop to false
 
@@ -195,23 +179,7 @@ meta: [{
 
 ![Date picker](./images/1.3.-Configuring-activity-metadata/datepicker.png)
 
-# 8. HTML with Quill editor
-
-## Code example
-
-```JSON
-meta: [{
-    "key": "html",
-    "type": "HTML",
-    "label": "html with quill"
-}]
-```
-
-## Preview
-
-![HTML Quill](./images/1.3.-Configuring-activity-metadata/html-quill.png)
-
-# 9. File upload
+# 7. File upload
 
 ## Code example
 
@@ -247,3 +215,35 @@ meta: [{
 ## Preview
 
 ![File upload](./images/1.3.-Configuring-activity-metadata/file-upload.png)
+
+# 8. HTML with Quill editor
+
+## Code example
+
+```JSON
+meta: [{
+    "key": "html",
+    "type": "HTML",
+    "label": "html with quill"
+}]
+```
+
+## Preview
+
+![HTML Quill](./images/1.3.-Configuring-activity-metadata/html-quill.png)
+
+# 9. Color picker
+
+## Code example
+
+```JSON
+meta: [{
+    "key": "colorKey",
+    "type": "COLOR",
+    "label": "Pick a color"
+}]
+```
+
+## Preview
+
+![Color picker](./images/1.3.-Configuring-activity-metadata/color-picker.png)
