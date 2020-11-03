@@ -4,7 +4,7 @@ Configurable inputs are elements that can be associated with the repository, [ac
 
 ### Common configuration properties
 
-* type - Input type, the `id` of the element being used to collect the data
+* type - Input type, the `id` of the component being used to collect the data
 * key - Property name that will be used to store input data, should be in `camelCase`
 * label - Display label
 
