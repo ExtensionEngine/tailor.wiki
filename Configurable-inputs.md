@@ -4,15 +4,15 @@ Configurable inputs are elements that can be associated with the repository, [ac
 
 ### Common configuration properties
 
-* key - property name that will be used to store input data
+* type - input type, the `id` of the element being used to collect the data
+* key - property name that will be used to store input data, should be in `camelCase`
+* label
 
-....
-
-
-```js
+```javascript
 {
-  type: 'INPUT'
-  key: 'foo' 
+  type: 'INPUT',
+  key: 'foo',
+  label: 'Foo'
 }
 ```
 
