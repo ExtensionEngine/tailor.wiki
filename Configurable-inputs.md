@@ -5,7 +5,9 @@ Configurable inputs are elements that can be associated with the repository, act
 ## Common configuration properties
 
 * key - property name that will be used to store input data
+
 ....
+
 
 ```js
 {
@@ -13,6 +15,9 @@ Configurable inputs are elements that can be associated with the repository, act
   key: 'foo' 
 }
 ```
+
+## Validation
+....
 
 Pre-installed core inputs:
 1. [Standard input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/_edit#1-input)
