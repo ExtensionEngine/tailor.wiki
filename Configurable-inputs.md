@@ -1,10 +1,33 @@
-# Introduction
+## Introduction
 
-Configurable inputs are elements that can be added to a repository, activity or content element. Core input elements are listed below, but custom inputs may be added as an extension.
+Configurable inputs are elements that can be associated with the repository, activity, or content element entity in order to store additional data about the entity. They are extensible and can be installed as a plugin.
 
-# 1. Input
+## Common configuration properties
 
-## Code example
+* key - property name that will be used to store input data
+
+```js
+{
+  type: 'inputTypeIe
+  key: 'keyUnderWhichDataIsStored'  
+
+}
+```
+
+Pre-installed core inputs:
+1. [Standard input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/_edit#1-input)
+2. Text Area
+3. Select
+4. Checkbox
+5. Switch
+6. Date picker
+7. File upload
+8. HTML input
+9. File upload
+
+### 1. Input
+
+#### Code example
 
 ```JSON
 meta: [{
