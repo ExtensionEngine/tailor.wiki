@@ -28,7 +28,7 @@ Pre-installed core inputs:
 6. Date picker
 7. File upload
 8. HTML input
-9. File upload
+9. Color picker
 
 ### 1. Input
 
