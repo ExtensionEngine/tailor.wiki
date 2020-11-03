@@ -30,7 +30,7 @@ Pre-installed core inputs:
 8. [HTML input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#8-html-with-quill-editor)
 9. [Color picker](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#9-color-picker)
 
-### 1. Input
+# 1. Input
 
 #### Code example
 
