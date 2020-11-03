@@ -11,8 +11,8 @@ Configurable inputs are elements that can be associated with the repository, [ac
 ```javascript
 const example = {
   type: 'INPUT',
-  key: 'foo',
-  label: 'Foo'
+  key: 'exampleInput',
+  label: 'Example input'
 };
 ```
 
