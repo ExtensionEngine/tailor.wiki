@@ -5,12 +5,12 @@ Configurable inputs are elements that can be associated with the repository, act
 ## Common configuration properties
 
 * key - property name that will be used to store input data
+....
 
 ```js
 {
-  type: 'inputTypeIe
-  key: 'keyUnderWhichDataIsStored'  
-
+  type: 'INPUT'
+  key: 'foo' 
 }
 ```
 
