@@ -20,7 +20,7 @@ const example = {
 ....
 
 Pre-installed core inputs:
-1. [Standard input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/_edit#1-input)
+1. [Standard input](https://github.com/ExtensionEngine/tailor/wiki/Configurable-inputs/#1-input)
 2. Text Area
 3. Select
 4. Checkbox
