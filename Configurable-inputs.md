@@ -29,6 +29,7 @@ Pre-installed core inputs:
 7. [File upload](#7-file-upload)
 8. [HTML input](#8-html-with-quill-editor)
 9. [Color picker](#9-color-picker)
+10. [Combobox](#10-combobox)
 
 # 1. Input
 
@@ -247,3 +248,27 @@ meta: [{
 ## Preview
 
 ![Color picker](./images/1.3.-Configuring-activity-metadata/color-picker.png)
+
+# 10. Combobox
+
+Supported configuration properties are `placeholder`, `label`, `multiple`, `chips`
+
+## Code example
+
+```JSON
+meta: [{
+    "key": "comboboxKey",
+    "type": "COMBOBOX",
+    "label": "Select From List Or Add New",
+    "options": [{
+      "label": "selection 1",
+      "value": 5
+    }, {
+      "label": "selection 2",
+      "value": 10
+    }, {
+      "label": "selection 3",
+      "value": 15
+    }]
+}]
+```
