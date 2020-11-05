@@ -1,6 +1,6 @@
 ## Introduction
 
-Configurable inputs are elements that can be associated with the repository, [activity](https://github.com/ExtensionEngine/tailor/wiki/1.3.-Configuring-activity-metadata), or content element entity in order to store additional data about the entity. They are extensible and can be installed as a plugin.
+Configurable inputs are elements that can be associated with the repository, [activity](https://github.com/ExtensionEngine/tailor/wiki/1.3.-Configuring-activity-metadata), or [content element](https://github.com/ExtensionEngine/tailor/wiki/1.5.-Configuring-content-element-meta) entity in order to store additional data about the entity. They are extensible and can be installed as a plugin.
 
 ### Common configuration properties
 
