@@ -35,19 +35,19 @@ Pre-installed core inputs:
 
 #### Code example
 
-```JSON
-meta: [{
-    "key": "inputKey",
-    "type": "INPUT",
-    "label": "Input field",
-    "placeholder": "Click to add...",
-    "validate": {
-        "rules": {
-            "required": false,
-            "max": 250
-        }
+```javascript
+const testInput = {
+  key: 'inputKey',
+  type: 'INPUT',
+  label: 'Input field',
+  placeholder: 'Click to add...',
+  validate: {
+      rules: {
+          required: false,
+          max: 250
     }
-}]
+  }
+}
 ```
 
 ## Preview
