@@ -272,3 +272,7 @@ meta: [{
     }]
 }]
 ```
+
+## Preview
+
+![Combobox](./images/1.3.-Configuring-activity-metadata/combobox.gif)
