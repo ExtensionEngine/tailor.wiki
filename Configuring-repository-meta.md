@@ -9,7 +9,7 @@ meta: [{
   key: 'switch1',
   type: 'SWITCH',
   label: 'Inactive'
-  }, {
+}, {
   key: 'description',
   type: 'TEXTAREA',
   label: 'Description',
