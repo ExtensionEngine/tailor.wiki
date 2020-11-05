@@ -84,43 +84,43 @@ To enable multiselect change the multiple prop to true.
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "selectKey",
-    "type": "SELECT",
-    "label": "Select From List",
-    "multiple": false,
-    "options": [{
-      "label": "selection 1",
-      "value": 5
-    }, {
-      "label": "selection 2",
-      "value": 10
-    }, {
-      "label": "selection 3",
-      "value": 15
-    }, 
-    {
-      "label": "Advocate",
-      "value": 20,
-      "img": "https://s3.amazonaws.com/gol-badges/advocate.svg"
-    }, 
-    {
-      "label": "Ally",
-      "value": 25,
-      "img": "https://s3.amazonaws.com/gol-badges/ally.svg"
-    }, 
-    {
-      "label": "Coach",
-      "value": 30,
-      "img": "https://s3.amazonaws.com/gol-badges/coach.svg"
-    },
-    {
-      "label": "Leveling Up",
-      "value": 35,
-      "img": "https://s3.amazonaws.com/gol-badges/leveling_up.svg"
-    }]
-}]
+```javascript
+const selectExample = {
+  key: 'selectKey',
+  type: 'SELECT',
+  label: 'Select From List',
+  multiple: false,
+  options: [{
+    label: 'selection 1',
+    value: 5
+  }, {
+    label: 'selection 2',
+    value: 10
+  }, {
+    label: 'selection 3',
+    value: 15
+  }, 
+  {
+    label: 'Advocate',
+    value: 20,
+    img: 'https://s3.amazonaws.com/gol-badges/advocate.svg'
+  }, 
+  {
+    label: 'Ally',
+    value: 25,
+    img: 'https://s3.amazonaws.com/gol-badges/ally.svg'
+  }, 
+  {
+    label: 'Coach',
+    value: 30,
+    img: 'https://s3.amazonaws.com/gol-badges/coach.svg'
+  },
+  {
+    label: 'Leveling Up',
+    value: 35,
+    img: 'https://s3.amazonaws.com/gol-badges/leveling_up.svg'
+  }]
+}
 ```
 
 ## Preview
@@ -131,13 +131,13 @@ meta: [{
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "checkboxKey",
-    "type": "CHECKBOX",
-    "label": "Generic checkbox label",
-    "description": "Description for a checkbox"
-}]
+```javascript
+const checkboxExample = {
+  key: 'checkboxKey',
+  type: 'CHECKBOX',
+  label: 'Generic checkbox label',
+  description: 'Description for a checkbox'
+}
 ```
 
 ## Preview
@@ -148,13 +148,13 @@ meta: [{
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "switchKey",
-    "type": "SWITCH",
-    "label": "Generic switch label",
-    "description": "Description for a switch"
-}]
+```javascript
+const switchExample = {
+  key: 'switchKey',
+  type: 'SWITCH',
+  label: 'Generic switch label',
+  description: 'Description for a switch'
+}
 ```
 
 ## Preview
@@ -167,13 +167,13 @@ Note: to disable time picker, change hideTime prop to false
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "datePicker",
-    "type": "DATETIME",
-    "label": "date picker",
-    "hideTime": false
-}]
+```javascript
+const datePickerExample = {
+  key: 'datePicker',
+  type: 'DATETIME',
+  label: 'date picker',
+  hideTime: false
+}
 ```
 
 ## Preview
@@ -184,33 +184,33 @@ meta: [{
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "file",
-    "type": "FILE",
-    "label": "File Upload",
-    "placeholder": "Click to add...",
-    "validate": {
-        "rules": {
-            "ext": [
-                "pdf",
-                "xlsx",
-                "mp3",
-                "ogg",
-                "wma",
-                "rar",
-                "tar.gz",
-                "7z",
-                "zip",
-                "jpg",
-                "jpeg",
-                "png",
-                "xml",
-                "tar"
-            ]
-        }
+```javascript
+const fileUploadExample = {
+  key: 'file',
+  type: 'FILE',
+  label: 'File Upload',
+  placeholder: 'Click to add...',
+  validate: {
+    rules: {
+      ext: [
+        'pdf',
+        'xlsx',
+        'mp3',
+        'ogg',
+        'wma',
+        'rar',
+        'tar.gz',
+        '7z',
+        'zip',
+        'jpg',
+        'jpeg',
+        'png',
+        'xml',
+        'tar'
+      ]
     }
-}]
+  }
+}
 ```
 
 ## Preview
@@ -221,12 +221,12 @@ meta: [{
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "html",
-    "type": "HTML",
-    "label": "html with quill"
-}]
+```javascript
+const HTMLQuillExample = {
+  key: 'html',
+  type: 'HTML',
+  label: 'html with quill'
+}
 ```
 
 ## Preview
@@ -237,12 +237,12 @@ meta: [{
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "colorKey",
-    "type": "COLOR",
-    "label": "Pick a color"
-}]
+```javascript
+const colorPickerExample = {
+  key: 'colorKey',
+  type: 'COLOR',
+  label: 'Pick a color'
+}
 ```
 
 ## Preview
@@ -255,22 +255,22 @@ Supported configuration properties are `placeholder`, `label`, `multiple`, `chip
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "comboboxKey",
-    "type": "COMBOBOX",
-    "label": "Select From List Or Add New",
-    "options": [{
-      "label": "selection 1",
-      "value": 5
-    }, {
-      "label": "selection 2",
-      "value": 10
-    }, {
-      "label": "selection 3",
-      "value": 15
-    }]
-}]
+```javascript
+const comboboxExample = {
+  key: 'comboboxKey',
+  type: 'COMBOBOX',
+  label: 'Select From List Or Add New',
+  options: [{
+    label: 'selection 1',
+    value: 5
+  }, {
+    label: 'selection 2',
+    value: 10
+  }, {
+    label: 'selection 3',
+    value: 15
+  }]
+}
 ```
 
 ## Preview
