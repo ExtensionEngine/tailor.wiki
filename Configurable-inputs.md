@@ -42,9 +42,9 @@ const testInput = {
   label: 'Input field',
   placeholder: 'Click to add...',
   validate: {
-      rules: {
-          required: false,
-          max: 250
+    rules: {
+      required: false,
+      max: 250
     }
   }
 }
@@ -58,20 +58,20 @@ const testInput = {
 
 ## Code example
 
-```JSON
-meta: [{
-    "key": "textareaKey",
-    "type": "TEXTAREA",
-    "label": "Description",
-    "placeholder": "Click to add...",
-    "validate": {
-        "rules": {
-            "required": false,
-            "max": 250,
-            "min": 5
-        } 
-    }
-}]
+```javascript
+const textAreaExample = {
+  key: 'textareaKey',
+  type: 'TEXTAREA',
+  label: 'Description',
+  placeholder: 'Click to add...',
+  validate: {
+    rules: {
+      required: false,
+      max: 250,
+      min: 5
+    } 
+  }
+}
 ```
 
 ## Preview
